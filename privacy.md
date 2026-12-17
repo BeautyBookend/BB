@@ -43,7 +43,6 @@ by third-party services used to host, secure, analyze,
 and operate the Site.
 </p>
 
-
 <h2>1. Information You May Provide Voluntarily</h2>
 
 <h3>Email Communications</h3>
@@ -104,23 +103,14 @@ include:
   <li>Your consent status</li>
 </ul>
 
-
-<h2>3. Website Hosting</h2>
-
-
-<h2>3. Website Hosting</h2>
+<h2>3. Website Hosting, Performance and Security</h2>
 
 <p>
-Beauty Bookend is hosted primarily using
-<strong>Cloudflare Pages</strong>, a website hosting
-service provided by Cloudflare.
+Beauty Bookend is hosted primarily using <strong>Cloudflare Pages</strong>, a website hosting service provided by Cloudflare. We use Cloudflare to provide website infrastructure, content delivery, performance optimization and security services. Cloudflare may process technical information associated with visits to the Site, including IP addresses, browser information and network requests and traffic data, to deliver and secure our website, protect its services, prevent malicious activity, and improve the reliability of its services.
 </p>
 
 <p>
-Cloudflare may process technical information associated
-with visits to the Site, including IP addresses, browser
-information, and network requests, to deliver, maintain,
-secure, and protect its services.
+For further information about Cloudflare's data processing practices, please review the Cloudflare Privacy Policy.
 </p>
 
 <p>
