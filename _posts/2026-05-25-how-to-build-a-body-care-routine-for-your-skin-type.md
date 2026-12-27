@@ -3,6 +3,7 @@ layout: post
 title: "How to Build a Body Care Routine for Your Skin Type"
 categories: ["Bath and Shower"]
 image: "/assets/images/Bath/how-to-build-a-body-care-routine-for-your-skin-type.webp"
+social_image: "/assets/images/Bath/how-to-build-a-body-care-routine-for-your-skin-type.webp"
 tags: [body care routine, body skincare for your skin type, dry vs oily body skin, sensitive skin body care, body acne routine, best ingredients for body care, AM PM body routine]
 description: "Build a body care routine tailored to your skin type. Learn the best ingredients, AM/PM steps, and weekly add‑ons for dry, oily, sensitive, or combination skin."
 ---
