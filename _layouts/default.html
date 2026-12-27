@@ -73,7 +73,14 @@
     <!-- Open Graph social sharing -->
     <meta property="og:title" content="{{ page.title | default: site.name | escape }}">
     <meta property="og:url" content="{{ page.url | absolute_url }}">
-    <meta property="og:type" content="website">
+    {% if page.layout == "post" %}
+      <meta property="og:type" content="article">
+	{% else %}
+	  <meta property="og:type" content="website">
+	{% endif %}
+
+	<meta property="og:site_name" content="Beauty Bookend">
+	
     <meta property="og:image" content="https://beautybookend.pages.dev/images/flower.webp">
 
     <!-- Twitter Card -->
