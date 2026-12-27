@@ -22,6 +22,7 @@
   {% if page.social_image %},
   "image": {{ page.social_image | absolute_url | jsonify }}
   {% endif %}
+  
   {% if page.date %},
   "datePublished": {{ page.date | date_to_xmlschema | jsonify }}
   {% endif %}
