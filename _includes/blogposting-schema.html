@@ -1,1 +1,40 @@
+{% if page.layout == "post" %}
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.description | default: site.description | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": {{ page.url | absolute_url | jsonify }}
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Beauty Bookend",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://beautybookend.pages.dev/images/flower.webp"
+    }
+  }
+  {% if page.social_image %},
+  "image": {{ page.social_image | absolute_url | jsonify }}
+  {% endif %}
+  
+  {% if page.date %},
+  "datePublished": {{ page.date | date_to_xmlschema | jsonify }}
+  {% endif %}
+  {% if page.last_modified_at and page.last_modified_at != empty %},
+  "dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }}
+  {% endif %},
+  "author": {
+    "@type": {{ page.author_type | default: "Person" | jsonify }},
+    "name": {{ page.author_name | jsonify }}
+  }
+  {% endif %}
+}
+</script>
+
+{% endif %}
