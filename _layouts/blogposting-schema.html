@@ -25,10 +25,9 @@
   {% if page.date %},
   "datePublished": {{ page.date | date_to_xmlschema | jsonify }}
   {% endif %}
-  {% if page.last_modified_at %},
+  {% if page.last_modified_at and page.last_modified_at != empty %},
   "dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }}
-  {% endif %}
-  {% if page.author_name %},
+  {% endif %},
   "author": {
     "@type": {{ page.author_type | default: "Person" | jsonify }},
     "name": {{ page.author_name | jsonify }}
