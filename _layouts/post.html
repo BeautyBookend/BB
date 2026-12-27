@@ -274,6 +274,12 @@ layout: default
     });
   });
 
+ function escapeCommentText(value) {
+  const element = document.createElement("span");
+  element.textContent = String(value ?? "");
+  return element.innerHTML;
+  }	
+
   // Fetch and display comments
   function fetchComments() {
   const urlWithParam = `${commentsEndpoint}?url=${encodeURIComponent(currentPostUrl)}&_=${Date.now()}`;
@@ -328,15 +334,15 @@ layout: default
         commentBlock.style = "border:1px solid #ddd;padding:12px;border-radius:8px;margin-bottom:15px;background:#f9f9f9;";
 
         commentBlock.innerHTML = `
-          <p style="margin:0;font-weight:bold;color:#dea8b8;">${entry.name} 
+          <p style="margin:0;font-weight:bold;color:#dea8b8;">${escapeCommentText(entry.name)} 
             <span style="font-weight:normal;color:#999;">(${new Date(entry.timestamp).toLocaleString()})</span>
           </p>
-          <p style="margin:8px 0 0;color:#444;">${entry.comment}</p>
+          <p style="margin:8px 0 0;color:#444;">{escapeCommentText(entry.comment)}</p>
           <p style="margin:6px 0 0;font-size:14px;color:#dea8b8;">Rating: 
             ${"★".repeat(entry.rating)}${"☆".repeat(5 - entry.rating)}
           </p>
           ${entry.reply ? `<div style="margin-top:10px;padding:10px;background:#eee;border-left:4px solid #dea8b8;color:#333;">
-            <strong>Reply:</strong> ${entry.reply}
+            <strong>Reply:</strong> ${escapeCommentText(entry.reply)}
           </div>` : ''}
         `;
         commentsList.appendChild(commentBlock);
