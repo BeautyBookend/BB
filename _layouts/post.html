@@ -361,7 +361,7 @@ layout: default
           <p style="margin:0;font-weight:bold;color:#dea8b8;">${escapeCommentText(entry.name)} 
             <span style="font-weight:normal;color:#999;">(${new Date(entry.timestamp).toLocaleString()})</span>
           </p>
-          <p style="margin:8px 0 0;color:#444;">{escapeCommentText(entry.comment)}</p>
+		  <p style="margin:8px 0 0;color:#444;">${escapeCommentText(entry.comment)}</p>
           <p style="margin:6px 0 0;font-size:14px;color:#dea8b8;">Rating: 
             ${ratingText}
           </p>
