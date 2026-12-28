@@ -44,10 +44,6 @@ layout: default
   </div>
 
    {% if page.tags %}
-  <meta name="keywords" content="{{ page.tags | join: ', ' }}">
-  {% endif %}
-
-   {% if page.tags %}
   <div class="post-tags">
     <strong>Tags:</strong><br>
     {{ page.tags | join: ", " }}
