@@ -702,7 +702,9 @@
 
 {% endunless %}
 
-{% include blogposting-schema.html %}	
+{% if page.layout == "post" %}
+  {% include blogposting-schema.html %}
+{% endif %}	
 	
 
 </head>
