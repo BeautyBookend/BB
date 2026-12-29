@@ -21,21 +21,22 @@ permalink: /disclaimer/
 
 <p>
 Welcome to
-<a href="https://beautybookend.github.io/BB/">
-https://beautybookend.github.io/BB/
+<a href="https://beautybookend.pages.dev/">
+https://beautybookend.pages.dev/
 </a> ("Beauty Bookend," "this website," "we," "us," or "our").
 </p>
 
 <p>
-Beauty Bookend provides general information about skincare, cosmetics,
-ingredients, beauty products, and related topics. Please read this Disclaimer
+Beauty Bookend provides general information about skincare, hair care,
+cosmetics, bath and body care, ingredients, beauty products, and related topics. Please read this Disclaimer
 carefully before using this website.
 </p>
 
 <p>
-By continuing to use this website, you acknowledge that you have had the
-opportunity to review this Disclaimer. If you do not agree with it, you should
-discontinue use of the website.
+Please review this Disclaimer before relying on any information on this
+website. If you do not agree with it, you should discontinue use of the website.
+Nothing in this Disclaimer is intended to remove any rights or remedies that
+cannot lawfully be waived.
 </p>
 
 
@@ -57,7 +58,9 @@ any disease, disorder, or medical condition.
 <p>
 Information on this website should not be used as a substitute for advice,
 diagnosis, or treatment from a physician, dermatologist, pharmacist, allergist,
-or other qualified healthcare professional.
+or other qualified healthcare professional. Do not disregard or delay seeking
+professional advice, or start, stop, or change a prescribed treatment, because
+of information on this website.
 </p>
 
 <p>
@@ -95,14 +98,24 @@ An at-home product test cannot guarantee that irritation, an allergic reaction,
 sensitization, or another adverse reaction will not occur during subsequent use.
 </p>
 
+<p>
+Terms such as "natural," "hypoallergenic," "gentle," or "suitable for sensitive
+skin" do not guarantee safety or freedom from allergens. Check the product's
+current label and ingredient list, and consult a qualified healthcare
+professional if you are unsure whether a product is appropriate for you.
+Use products only for their intended purpose, follow warnings relating to
+application areas and keep products out of the reach of children as directed.
+</p>
+
 
 <h2>3. No Professional Relationship</h2>
 
 <p>
 The authors and contributors to Beauty Bookend are providing general
 informational content and are not acting as your physician, dermatologist,
-pharmacist, allergist, cosmetic chemist, or other healthcare professional
-unless expressly stated otherwise.
+pharmacist, allergist, cosmetic chemist, or other qualified professional.
+Unless explicitly identified as such, content has not undergone independent
+medical, dermatological, or formulation-safety review.
 </p>
 
 <p>
@@ -110,6 +123,13 @@ Accessing, reading, commenting on, or otherwise using this website does not
 create a doctor-patient, healthcare professional-patient, professional-client,
 or other fiduciary relationship between you and Beauty Bookend or its owner,
 authors, or contributors.
+</p>
+
+<p>
+Replies to comments, emails, or other communications are for general
+informational purposes only. Beauty Bookend does not provide individualized
+diagnoses, treatment recommendations, allergy assessments, or professional
+consultations through these channels.
 </p>
 
 
@@ -159,36 +179,70 @@ guarantee of safety, stability, preservation, effectiveness, or suitability.
 </p>
 
 <p>
-If you choose to make or use a DIY product discussed on this website, you are
-responsible for evaluating whether the ingredients, concentrations, preparation
-method, storage, and intended use are appropriate for your circumstances.
+Unless expressly stated otherwise, DIY recipes and formulations have not
+been independently tested or professionally validated for microbial safety,
+preservation, stability, shelf life, or suitability for a particular person.
+A recipe, ingredient percentage, or suggested storage period should not be
+treated as evidence that a finished preparation is safe.
+</p>
+
+<p>
+Use ingredients intended for the proposed cosmetic application and follow
+the supplier's current safety information, concentration limits, dilution
+requirements, and handling instructions. Do not assume that substitutions,
+changes in concentration, or additional ingredients will be safe. Water-based
+or water-containing preparations may require an appropriate preservation
+system and professional evaluation. Essential oils and other concentrated
+ingredients can cause adverse reactions if used incorrectly.
+</p>
+
+<p>
+If you choose to make or use a DIY product discussed on this website, consider
+whether the ingredients, concentrations, preparation method, storage, and
+intended use are appropriate for your circumstances. If you cannot establish
+that the preparation is suitable and safe for its intended use, do not make
+or use it; seek assistance from a qualified professional.
+</p>
+
+<p>
+DIY information is not a substitute for professional formulation work,
+safety assessment, product testing, or regulatory advice. It should not
+be relied upon as validation of a product intended for sale or distribution.
 </p>
 
 
 <h2>6. Product Reactions &amp; When to Seek Help</h2>
 
 <p>
-Stop using a product if you experience a significant or concerning reaction.
+Stop using a product if you experience or suspect an adverse reaction.
 For persistent, worsening, or significant symptoms, seek advice from an
 appropriate healthcare professional.
 </p>
 
 <p>
-Symptoms such as difficulty breathing or swallowing, severe swelling of the
+If you experience difficulty breathing or swallowing, severe swelling of the
 face, lips, tongue, or throat, faintness, or other signs of a severe allergic
-reaction may require immediate emergency medical attention.
+reaction, seek emergency medical assistance immediately. Call your local
+emergency number (911 in Canada and the United States).
 </p>
 
 <p>
 Beauty Bookend is not an emergency medical service and should never be used
-instead of appropriate emergency or professional medical care.
+instead of appropriate emergency or professional medical care. Do not wait
+for a response to a website comment or email before seeking urgent assistance.
+</p>
+
+<p>
+For information on using cosmetics safely and reporting adverse reactions
+in Canada, see
+<a href="https://www.canada.ca/en/health-canada/services/cosmetics/cosmetics-safety.html">Health Canada's cosmetic safety guidance</a>.
 </p>
 
 
 <h2>7. Accuracy, Completeness &amp; Currency of Information</h2>
 
 <p>
-We make reasonable efforts to provide useful and accurate information.
+We aim to provide useful and accurate information.
 However, skincare research, cosmetic formulations, product ingredients,
 manufacturer instructions, product availability, scientific knowledge,
 regulations, and professional guidance may change over time.
@@ -208,16 +262,21 @@ Older articles may contain information that has subsequently changed.
 <p>
 Where appropriate, readers are encouraged to verify important information
 using current manufacturer instructions, authoritative sources, or qualified
-professionals.
+professionals. A cited source, reference, or link does not necessarily
+establish that every statement in an article is correct or applicable
+to a particular person.
 </p>
 
 
 <h2>8. Product Reviews, Opinions &amp; Recommendations</h2>
 
 <p>
-Unless otherwise stated, opinions expressed on Beauty Bookend reflect the
-author's opinion or experience at the time the content was prepared.
-Individual experiences and results may differ.
+Articles may contain general product information, ingredient research,
+comparisons, editorial opinions, or personal experiences. A product's
+inclusion in an article does not, on its own, indicate that it has been
+personally purchased, tested, or used by the website owner. Personal
+experiences and testimonials should only be presented where they reflect
+genuine firsthand experience. Individual experiences and results may differ.
 </p>
 
 <p>
@@ -245,15 +304,16 @@ compensation, generally at no additional cost to you.
 <p>
 Beauty Bookend may also occasionally receive products, samples, discounts,
 services, sponsorship payments, or other benefits from brands or retailers.
-When a material connection exists in relation to particular content, we will
-make reasonable efforts to disclose that connection clearly with the relevant
-content.
+When a material connection exists in relation to particular content, our
+policy is to disclose it clearly and prominently alongside the relevant
+product recommendation, endorsement, or affiliate link. This general
+Disclaimer does not replace a disclosure specific to that content.
 </p>
 
 <p>
 Compensation or receipt of a product does not guarantee a favourable review
-or recommendation. Opinions expressed are intended to reflect the author's
-genuine views and experience.
+or recommendation. Product reviews and testimonials should accurately
+reflect genuine views and actual experiences where personal use is claimed.
 </p>
 
 <p>
@@ -287,9 +347,9 @@ restricted, or limited.
 
 <p>
 To the fullest extent permitted by applicable law, Beauty Bookend and its
-owner, authors, contributors, affiliates, and representatives will not be
-liable for losses, injuries, claims, damages, costs, or expenses arising from
-or related to reliance on, use of, or inability to use information or
+owner, authors, contributors, affiliates, and representatives disclaim
+liability for losses, injuries, claims, damages, costs, or expenses arising
+from or related to reliance on, use of, or inability to use information or
 materials provided on this website.
 </p>
 
@@ -302,8 +362,10 @@ products, or external websites.
 </p>
 
 <p>
-Nothing in this section excludes or limits liability where such exclusion or
-limitation is prohibited by applicable law.
+Nothing in this section excludes or limits liability for personal injury
+or other harm to the extent that such liability cannot lawfully be excluded
+or limited. Nothing in this Disclaimer overrides non-waivable statutory
+rights, legal duties, or remedies.
 </p>
 
 
@@ -347,6 +409,12 @@ user-submitted material that we consider inappropriate, misleading, harmful,
 unlawful, promotional, abusive, or unrelated to the discussion.
 </p>
 
+<p>
+Comments may not be reviewed or answered immediately. Readers should not
+rely on comments as verified medical, cosmetic safety, or formulation advice.
+Do not submit sensitive personal or medical information in public comments.
+</p>
+
 
 <h2>14. Personal Responsibility</h2>
 
@@ -368,22 +436,30 @@ manufacturer warnings, professional medical advice, or symptoms that may
 require professional assessment.
 </p>
 
-<h2>15. Editorial Process</h2>
+<h2 id="editorial-process">15. Editorial Process and Use of Artificial Intelligence</h2>
 
 <p>
-Beauty Bookend uses AI-assisted writing and research tools to help develop, organize and present informative articles about skincare, hair care, cosmetics, and bath and body care.
+Beauty Bookend uses AI-assisted writing and research tools, including
+generative AI, to help develop, organize, and present articles about
+skincare, hair care, cosmetics, and bath and body care.
 </p>
 
 <p>
-Articles are reviewed and edited by the website owner before publication, with the aim of providing clear, practical and informative content. However, information may contain inaccuracies, omissions or outdated details.
+Articles are reviewed and edited by the website owner before publication,
+with the aim of providing clear, practical, and informative content.
+AI-generated material can contain inaccuracies, omissions, unsupported
+claims, incorrect references, or outdated details. Editorial review does
+not constitute independent scientific verification, professional medical
+review, or product safety testing.
 </p>
 
 <p>
-All content is provided for general educational and informational purposes and is not intended to constitute medical, dermatological or other professional advice. Individual experiences, results and reactions may vary.
-</p>
-  
-<p>
-Readers are encouraged to independently verify information, follow applicable product instructions and safety precautions, and consult a qualified healthcare professional regarding their individual circumstances.
+All content is provided for general educational and informational purposes
+and is not intended to constitute medical, dermatological, or other
+professional advice. Individual experiences, results, and reactions may vary.
+Readers are encouraged to independently verify information, follow product
+instructions and safety precautions, and consult a qualified healthcare
+professional regarding their individual circumstances.
 </p>
 
 <h2>16. Changes to This Disclaimer</h2>
@@ -410,7 +486,11 @@ Beauty Bookend, including our Privacy Policy and Cookie Policy.
 <h2>Contact</h2>
 
 <p>
-If you have questions about this Disclaimer or Beauty Bookend, please contact:
+If you have questions about this Disclaimer or Beauty Bookend, or wish to
+report a possible factual error or safety concern in an article, please
+contact us with the relevant article URL and a description of the concern.
+Please do not send sensitive medical information. The contact address
+below is not a medical advice or emergency service.
 </p>
 
 <p>
@@ -521,6 +601,7 @@ ol {
     
   } /* End Mobile */
 </style>
+
 
 
 
