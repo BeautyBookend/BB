@@ -368,8 +368,25 @@ manufacturer warnings, professional medical advice, or symptoms that may
 require professional assessment.
 </p>
 
+<h2>15. Editorial Process</h2>h2>
 
-<h2>15. Changes to This Disclaimer</h2>
+<p>
+Beauty Bookend uses AI-assisted writing and research tools to help develop, organize and present informative articles about skincare, hair care, cosmetics, and bath and body care.
+</p>
+
+<p>
+Articles are reviewed and edited by the website owner before publication, with the aim of providing clear, practical and informative content. However, information may contain inaccuracies, omissions or outdated details.
+</p>
+
+<p>
+All content is provided for general educational and informational purposes and is not intended to constitute medical, dermatological or other professional advice. Individual experiences, results and reactions may vary.
+</p>
+  
+<p>
+Readers are encouraged to independently verify information, follow applicable product instructions and safety precautions, and consult a qualified healthcare professional regarding their individual circumstances.
+</p>
+
+<h2>16. Changes to This Disclaimer</h2>
 
 <p>
 Beauty Bookend may revise this Disclaimer from time to time to reflect changes
@@ -382,7 +399,7 @@ was most recently revised.
 </p>
 
 
-<h2>16. Other Website Policies</h2>
+<h2>17. Other Website Policies</h2>
 
 <p>
 This Disclaimer should be read together with any other policies published on
