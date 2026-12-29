@@ -368,7 +368,7 @@ manufacturer warnings, professional medical advice, or symptoms that may
 require professional assessment.
 </p>
 
-<h2>15. Editorial Process</h2>h2>
+<h2>15. Editorial Process</h2>
 
 <p>
 Beauty Bookend uses AI-assisted writing and research tools to help develop, organize and present informative articles about skincare, hair care, cosmetics, and bath and body care.
