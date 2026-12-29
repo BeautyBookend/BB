@@ -15,7 +15,7 @@ permalink: /disclaimer/
 
 <h2>Website Disclaimer</h2>
 
-<p><strong>Last updated: October 2, 2026</strong></p>
+<p><strong>Last updated: December 29, 2026</strong></p>
 
 <br /><br />
 
